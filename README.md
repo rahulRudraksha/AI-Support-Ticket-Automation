@@ -233,6 +233,19 @@ Ideas for later versions (not included in v1):
 
 ---
 
+## 10. Run Tests
+
+Run the standard-library test suite from the project root:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The tests cover prompt loading, Groq model configuration, workflow output,
+and application file handling.
+
+---
+
 ## License
 
 Educational project — use and modify freely for learning and tutorials.

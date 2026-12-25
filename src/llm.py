@@ -31,8 +31,8 @@ def create_llm():
     api_key = os.getenv("GROQ_API_KEY")
     if not api_key or api_key.strip() in {"", "your_api_key_here"}:
         print(
-            "ERROR: OPENAI_API_KEY is missing.\n"
-            "Copy .env.example to .env and add your OpenAI API key."
+            "ERROR: GROQ_API_KEY is missing.\n"
+            "Copy env.example to .env and add your Groq API key."
         )
         sys.exit(1)
 
